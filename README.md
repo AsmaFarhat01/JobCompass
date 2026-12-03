@@ -1,5 +1,7 @@
 # 🧭 JobCompass
 
+🔗 **[Live Demo](https://jobcompass-t5qk.onrender.com)** (free hosting, so the first load can take about a minute)
+
 An AI agent that helps you decide **whether a job is worth applying to**, rewrites your resume for it **without inventing anything**, and drafts a short outreach message.
 
 Paste or upload a job description and your resume. JobCompass scores the match, rewrites the resume, scores it again, and lets you confirm the employer before it looks for a contact and drafts a message.
